@@ -1,0 +1,11 @@
+.venv/
+agent/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+catboost_info/
+.DS_Store
+data/*.db
+
+
